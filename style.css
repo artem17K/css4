@@ -144,17 +144,28 @@ input::placeholder {
 }
 
 .main-block__button--video {
+    display: flex;
+    justify-content: center;
+    align-items: center;
     width: 57px;
     height: 57px;
     border-radius: 100%;
     border: none;
     background: #FFF8F0;
     box-shadow: 0px 20px 36px -16px #0000001A;
+    flex-shrink: 0;
 }
 
-.main-block__button--video img {
-    display: block;
-    margin: auto;
+.main-block__button--video-text{
+    font-weight: 600; 
+    font-size: 20px;
+    color: black;
+    text-decoration: none;
+}
+
+.main-block__button--video-text:hover {
+    text-decoration: underline;
+    cursor: pointer;
 }
 
 .main-block__button--video:hover {
